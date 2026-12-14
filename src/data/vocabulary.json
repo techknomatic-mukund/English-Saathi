@@ -1,0 +1,47 @@
+[
+  {
+    "id": "family", "title": "Family & People", "titleMr": "कुटुंब आणि माणसे", "icon": "people",
+    "words": [
+      {"id":"mother","en":"Mother","mr":"आई","example":"My mother cooks very well.","exampleMr":"माझी आई खूप छान स्वयंपाक करते."},
+      {"id":"father","en":"Father","mr":"वडील","example":"My father works in a bank.","exampleMr":"माझे वडील बँकेत काम करतात."},
+      {"id":"brother","en":"Brother","mr":"भाऊ","example":"I have one younger brother.","exampleMr":"मला एक लहान भाऊ आहे."},
+      {"id":"sister","en":"Sister","mr":"बहीण","example":"My sister is a doctor.","exampleMr":"माझी बहीण डॉक्टर आहे."},
+      {"id":"friend","en":"Friend","mr":"मित्र","example":"He is my best friend.","exampleMr":"तो माझा जिवलग मित्र आहे."},
+      {"id":"teacher","en":"Teacher","mr":"शिक्षक","example":"Our teacher is very kind.","exampleMr":"आमचे शिक्षक खूप प्रेमळ आहेत."},
+      {"id":"neighbour","en":"Neighbour","mr":"शेजारी","example":"My neighbour is helpful.","exampleMr":"माझे शेजारी मदत करणारे आहेत."},
+      {"id":"child","en":"Child","mr":"मूल","example":"The child is playing outside.","exampleMr":"मूल बाहेर खेळत आहे."},
+      {"id":"grandfather","en":"Grandfather","mr":"आजोबा","example":"My grandfather tells good stories.","exampleMr":"माझे आजोबा छान गोष्टी सांगतात."},
+      {"id":"grandmother","en":"Grandmother","mr":"आजी","example":"My grandmother lives in the village.","exampleMr":"माझी आजी गावात राहते."}
+    ]
+  },
+  {
+    "id": "verbs", "title": "Common Verbs", "titleMr": "रोजच्या क्रिया", "icon": "flash",
+    "words": [
+      {"id":"eat","en":"Eat","mr":"खाणे","example":"We eat lunch at one o'clock.","exampleMr":"आम्ही एक वाजता जेवतो."},
+      {"id":"drink","en":"Drink","mr":"पिणे","example":"Please drink more water.","exampleMr":"कृपया जास्त पाणी प्या."},
+      {"id":"go","en":"Go","mr":"जाणे","example":"I go to school by bus.","exampleMr":"मी बसने शाळेत जातो."},
+      {"id":"come","en":"Come","mr":"येणे","example":"Please come to my house.","exampleMr":"कृपया माझ्या घरी या."},
+      {"id":"read","en":"Read","mr":"वाचणे","example":"I read a book every night.","exampleMr":"मी रोज रात्री पुस्तक वाचतो."},
+      {"id":"write","en":"Write","mr":"लिहिणे","example":"She writes a letter.","exampleMr":"ती पत्र लिहिते."},
+      {"id":"sleep","en":"Sleep","mr":"झोपणे","example":"The baby is sleeping.","exampleMr":"बाळ झोपले आहे."},
+      {"id":"walk","en":"Walk","mr":"चालणे","example":"I walk in the park every morning.","exampleMr":"मी रोज सकाळी बागेत चालतो."},
+      {"id":"speak","en":"Speak","mr":"बोलणे","example":"I want to speak English fluently.","exampleMr":"मला इंग्रजी अस्खलित बोलायचे आहे."},
+      {"id":"listen","en":"Listen","mr":"ऐकणे","example":"Listen to the teacher carefully.","exampleMr":"शिक्षकांचे नीट ऐका."}
+    ]
+  },
+  {
+    "id": "home", "title": "Things at Home", "titleMr": "घरातील वस्तू", "icon": "home",
+    "words": [
+      {"id":"door","en":"Door","mr":"दरवाजा","example":"Please close the door.","exampleMr":"कृपया दरवाजा बंद करा."},
+      {"id":"window","en":"Window","mr":"खिडकी","example":"Open the window, please.","exampleMr":"कृपया खिडकी उघडा."},
+      {"id":"table","en":"Table","mr":"टेबल","example":"The food is on the table.","exampleMr":"जेवण टेबलावर आहे."},
+      {"id":"chair","en":"Chair","mr":"खुर्ची","example":"Please sit on the chair.","exampleMr":"कृपया खुर्चीवर बसा."},
+      {"id":"bed","en":"Bed","mr":"पलंग","example":"The bed is very comfortable.","exampleMr":"पलंग खूप आरामदायी आहे."},
+      {"id":"book","en":"Book","mr":"पुस्तक","example":"This book is interesting.","exampleMr":"हे पुस्तक रंजक आहे."},
+      {"id":"water","en":"Water","mr":"पाणी","example":"Can I have some water?","exampleMr":"मला थोडे पाणी मिळेल का?"},
+      {"id":"key","en":"Key","mr":"चावी","example":"I lost my key.","exampleMr":"माझी चावी हरवली."},
+      {"id":"phone","en":"Phone","mr":"फोन","example":"My phone is on the sofa.","exampleMr":"माझा फोन सोफ्यावर आहे."},
+      {"id":"clock","en":"Clock","mr":"घड्याळ","example":"The clock is on the wall.","exampleMr":"घड्याळ भिंतीवर आहे."}
+    ]
+  }
+]

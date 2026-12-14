@@ -1,0 +1,96 @@
+[
+  {
+    "id": "articles", "title": "Articles: a, an, the", "titleMr": "उपपदे (Articles)", "icon": "text",
+    "explanationMr": [
+      "'a' आणि 'an' चा वापर कोणत्याही एका, अनिश्चित वस्तूसाठी होतो.",
+      "व्यंजनाच्या आवाजाने सुरू होणाऱ्या शब्दापूर्वी 'a' वापरा (a book, a dog).",
+      "स्वराच्या आवाजाने (a, e, i, o, u) सुरू होणाऱ्या शब्दापूर्वी 'an' वापरा (an apple, an hour).",
+      "'the' चा वापर ठराविक, ज्ञात वस्तूसाठी होतो (the sun, the book on the table)."
+    ],
+    "examples": [
+      {"en":"I have a pen.","mr":"माझ्याकडे एक पेन आहे."},
+      {"en":"She eats an apple every day.","mr":"ती रोज एक सफरचंद खाते."},
+      {"en":"The sun rises in the east.","mr":"सूर्य पूर्वेला उगवतो."}
+    ],
+    "exercises": [
+      {"sentence":"I need ___ umbrella.","options":["a","an","the"],"answer":"an"},
+      {"sentence":"He is ___ doctor.","options":["a","an","the"],"answer":"a"},
+      {"sentence":"Please close ___ door.","options":["a","an","the"],"answer":"the"}
+    ]
+  },
+  {
+    "id": "be-verbs", "title": "am / is / are", "titleMr": "am, is, are चा वापर", "icon": "person",
+    "explanationMr": [
+      "'am', 'is', 'are' म्हणजे 'आहे / आहेस / आहेत'.",
+      "I सोबत 'am' वापरतात: I am happy.",
+      "He, She, It आणि एकवचनी नामासोबत 'is' वापरतात: She is a teacher.",
+      "You, We, They आणि अनेकवचनी नामासोबत 'are' वापरतात: They are students."
+    ],
+    "examples": [
+      {"en":"I am a student.","mr":"मी विद्यार्थी आहे."},
+      {"en":"He is my brother.","mr":"तो माझा भाऊ आहे."},
+      {"en":"We are ready.","mr":"आम्ही तयार आहोत."}
+    ],
+    "exercises": [
+      {"sentence":"I ___ very happy today.","options":["am","is","are"],"answer":"am"},
+      {"sentence":"She ___ my best friend.","options":["am","is","are"],"answer":"is"},
+      {"sentence":"They ___ at home.","options":["am","is","are"],"answer":"are"}
+    ]
+  },
+  {
+    "id": "simple-present", "title": "Simple Present Tense", "titleMr": "साधा वर्तमानकाळ", "icon": "sunny",
+    "explanationMr": [
+      "रोजच्या सवयी, नेहमी घडणाऱ्या गोष्टी आणि सत्य सांगण्यासाठी साधा वर्तमानकाळ वापरतात.",
+      "I, You, We, They सोबत क्रियापदाचे मूळ रूप वापरा: I play cricket.",
+      "He, She, It सोबत क्रियापदाला s / es लावा: She plays cricket.",
+      "नकारासाठी do not / does not वापरा: I do not play. He does not play."
+    ],
+    "examples": [
+      {"en":"I drink tea every morning.","mr":"मी रोज सकाळी चहा पितो."},
+      {"en":"She works in an office.","mr":"ती ऑफिसमध्ये काम करते."},
+      {"en":"He does not like coffee.","mr":"त्याला कॉफी आवडत नाही."}
+    ],
+    "exercises": [
+      {"sentence":"She ___ to school every day.","options":["go","goes","going"],"answer":"goes"},
+      {"sentence":"They ___ football on Sundays.","options":["play","plays","playing"],"answer":"play"},
+      {"sentence":"He does not ___ tea.","options":["like","likes","liking"],"answer":"like"}
+    ]
+  },
+  {
+    "id": "simple-past", "title": "Simple Past Tense", "titleMr": "साधा भूतकाळ", "icon": "time",
+    "explanationMr": [
+      "पूर्वी घडून गेलेल्या गोष्टी सांगण्यासाठी साधा भूतकाळ वापरतात.",
+      "बहुतेक क्रियापदांना ed लावतात: work → worked, play → played.",
+      "काही क्रियापदांची रूपे वेगळी असतात: go → went, eat → ate, see → saw.",
+      "नकारासाठी did not + क्रियापदाचे मूळ रूप वापरा: I did not go."
+    ],
+    "examples": [
+      {"en":"I visited my uncle yesterday.","mr":"मी काल माझ्या काकांकडे गेलो होतो."},
+      {"en":"We went to the market.","mr":"आम्ही बाजारात गेलो."},
+      {"en":"She did not call me.","mr":"तिने मला फोन केला नाही."}
+    ],
+    "exercises": [
+      {"sentence":"Yesterday I ___ a movie.","options":["watch","watched","watching"],"answer":"watched"},
+      {"sentence":"He ___ to Pune last week.","options":["go","goes","went"],"answer":"went"},
+      {"sentence":"They did not ___ the exam.","options":["pass","passed","passing"],"answer":"pass"}
+    ]
+  },
+  {
+    "id": "prepositions", "title": "in, on, at", "titleMr": "शब्दयोगी अव्यये (in, on, at)", "icon": "location",
+    "explanationMr": [
+      "'in' म्हणजे 'मध्ये' — बंद जागा, शहर, महिना, वर्ष: in the room, in Pune, in May.",
+      "'on' म्हणजे 'वर' — पृष्ठभाग, दिवस, तारीख: on the table, on Monday.",
+      "'at' म्हणजे 'येथे / ला' — नेमकी जागा किंवा वेळ: at the bus stop, at 5 o'clock."
+    ],
+    "examples": [
+      {"en":"The keys are on the table.","mr":"चाव्या टेबलावर आहेत."},
+      {"en":"I live in Mumbai.","mr":"मी मुंबईत राहतो."},
+      {"en":"The class starts at nine.","mr":"वर्ग नऊ वाजता सुरू होतो."}
+    ],
+    "exercises": [
+      {"sentence":"The book is ___ the table.","options":["in","on","at"],"answer":"on"},
+      {"sentence":"We meet ___ 6 o'clock.","options":["in","on","at"],"answer":"at"},
+      {"sentence":"She was born ___ July.","options":["in","on","at"],"answer":"in"}
+    ]
+  }
+]

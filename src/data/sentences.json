@@ -1,0 +1,41 @@
+[
+  {
+    "id": "greetings", "title": "Greetings & Politeness", "titleMr": "अभिवादन आणि शिष्टाचार", "icon": "hand-left",
+    "items": [
+      {"id":"g1","mr":"शुभ प्रभात!","en":"Good morning!"},
+      {"id":"g2","mr":"तुम्ही कसे आहात?","en":"How are you?"},
+      {"id":"g3","mr":"मी ठीक आहे, धन्यवाद.","en":"I am fine, thank you."},
+      {"id":"g4","mr":"तुम्हाला भेटून आनंद झाला.","en":"Nice to meet you."},
+      {"id":"g5","mr":"कृपया मला मदत करा.","en":"Please help me."},
+      {"id":"g6","mr":"माफ करा, मला समजले नाही.","en":"Sorry, I did not understand."},
+      {"id":"g7","mr":"तुमचे नाव काय आहे?","en":"What is your name?"},
+      {"id":"g8","mr":"पुन्हा भेटू.","en":"See you again."}
+    ]
+  },
+  {
+    "id": "shopping", "title": "Market & Shopping", "titleMr": "बाजार आणि खरेदी", "icon": "cart",
+    "items": [
+      {"id":"s1","mr":"याची किंमत किती आहे?","en":"How much is this?"},
+      {"id":"s2","mr":"हे खूप महाग आहे.","en":"This is too expensive."},
+      {"id":"s3","mr":"थोडी सूट मिळेल का?","en":"Can I get a discount?"},
+      {"id":"s4","mr":"मला दोन किलो तांदूळ हवा आहे.","en":"I need two kilos of rice."},
+      {"id":"s5","mr":"तुमच्याकडे दुसरा रंग आहे का?","en":"Do you have another colour?"},
+      {"id":"s6","mr":"मी कार्डने पैसे देऊ शकतो का?","en":"Can I pay by card?"},
+      {"id":"s7","mr":"कृपया मला बिल द्या.","en":"Please give me the bill."},
+      {"id":"s8","mr":"मला हे आवडले.","en":"I like this."}
+    ]
+  },
+  {
+    "id": "travel", "title": "Travel & Directions", "titleMr": "प्रवास आणि पत्ता", "icon": "bus",
+    "items": [
+      {"id":"t1","mr":"बस स्टॉप कुठे आहे?","en":"Where is the bus stop?"},
+      {"id":"t2","mr":"हा रस्ता स्टेशनला जातो का?","en":"Does this road go to the station?"},
+      {"id":"t3","mr":"सरळ जा आणि डावीकडे वळा.","en":"Go straight and turn left."},
+      {"id":"t4","mr":"पुढची बस कधी येईल?","en":"When will the next bus come?"},
+      {"id":"t5","mr":"मला पुण्याचे एक तिकीट हवे आहे.","en":"I want one ticket to Pune."},
+      {"id":"t6","mr":"मला उशीर झाला आहे.","en":"I am late."},
+      {"id":"t7","mr":"कृपया इथे थांबा.","en":"Please stop here."},
+      {"id":"t8","mr":"येथून जवळ आहे का?","en":"Is it near here?"}
+    ]
+  }
+]
