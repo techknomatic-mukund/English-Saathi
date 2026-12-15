@@ -29,3 +29,16 @@ src/
 Edit the JSON files in `src/data/`. Quizzes are generated from that content automatically.
 Progress is keyed `type:id` (e.g. `vocab:family`) in the `completed_lessons` SQLite table;
 quiz scores go in `quiz_results`.
+
+## Speaking practice (development build required)
+Learn → Speaking Practice: speak any sentence, the app checks the grammar (free public
+LanguageTool API, no key/account, needs internet), reads the corrected sentence aloud and asks you to repeat it.
+
+Speech recognition is a native module, so it does **not** work in Expo Go. Build a development APK once:
+```
+npm i -g eas-cli
+eas login                                   # free Expo account
+eas build -p android --profile development  # downloads an APK to install on the phone
+npx expo start --dev-client                 # then open the installed app and connect
+```
+The rest of the app still runs in Expo Go; the Speaking screen shows a notice there.

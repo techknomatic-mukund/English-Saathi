@@ -7,7 +7,13 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "ios": { "supportsTablet": true },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow English Saathi to use speech recognition.",
+        "NSMicrophoneUsageDescription": "Allow English Saathi to use the microphone for speaking practice."
+      }
+    },
     "android": {
       "package": "com.englishsaathi.app",
       "adaptiveIcon": {
@@ -16,9 +22,39 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
-    "web": { "favicon": "./assets/favicon.png" },
-    "plugins": ["expo-router", "expo-sqlite", "expo-asset"]
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-asset",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow English Saathi to use the microphone for speaking practice.",
+          "speechRecognitionPermission": "Allow English Saathi to use speech recognition.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox",
+            "com.google.android.as"
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "90f266a6-9122-4846-9a60-a193f9dbbd4b"
+      }
+    }
   }
 }

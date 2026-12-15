@@ -26,6 +26,7 @@ export default function TabsLayout() {
     >
       <Tabs.Screen name="index" options={tab('Home', 'home', 'home-outline')} />
       <Tabs.Screen name="learn" options={tab('Learn', 'book', 'book-outline')} />
+      <Tabs.Screen name="speak" options={tab('Speak', 'mic', 'mic-outline')} />
       <Tabs.Screen name="quiz" options={tab('Quiz', 'help-circle', 'help-circle-outline')} />
       <Tabs.Screen name="profile" options={tab('Profile', 'person', 'person-outline')} />
     </Tabs>
