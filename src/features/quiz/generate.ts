@@ -1,4 +1,5 @@
 import { grammarTopics, sentenceSets, vocabLessons } from '@/data';
+import { getLevel, parseLevelType, quizLevels } from '@/data/levels';
 import type { Question, QuizType } from '@/types';
 
 export const QUESTIONS_PER_QUIZ = 10;
@@ -54,7 +55,37 @@ function translateQuestions(): Question[] {
   });
 }
 
+/** Levels past the hand-written ones: fresh mix from the whole word bank, harder as n grows. */
+function endlessLevel(n: number): Question[] {
+  const mcq = Math.max(2, 5 - Math.floor(n / 4));
+  const fill = Math.min(4, 2 + Math.floor(n / 6));
+  const trans = QUESTIONS_PER_QUIZ - mcq - fill;
+  return [
+    ...shuffle(mcqQuestions()).slice(0, mcq),
+    ...shuffle(fillQuestions()).slice(0, fill),
+    ...shuffle(translateQuestions()).slice(0, trans),
+  ];
+}
+
+function levelQuestions(id: number): Question[] {
+  const level = getLevel(id);
+  if (!level) return endlessLevel(id - quizLevels.length);
+  // keep question order (easy -> hard); only shuffle the answer options
+  return level.items.map((it): Question =>
+    it.k === 'c'
+      ? { kind: 'fill', sentence: it.prompt, options: shuffle([it.answer, ...it.wrong]), answer: it.answer }
+      : {
+          kind: 'translate',
+          promptMr: it.mr,
+          answer: it.en.split(' '),
+          bank: shuffle([...it.en.split(' '), ...it.extra]),
+        }
+  );
+}
+
 export function buildQuiz(type: QuizType): Question[] {
+  const levelId = parseLevelType(type);
+  if (levelId !== null) return levelQuestions(levelId);
   let pool: Question[];
   if (type === 'mcq') pool = mcqQuestions();
   else if (type === 'fill') pool = fillQuestions();

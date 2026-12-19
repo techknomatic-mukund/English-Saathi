@@ -1,11 +1,10 @@
 import React from 'react';
 import { Alert, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { AppButton, Card, ProgressBar, Screen, SectionHeader, StatTile } from '@/components';
+import { AppButton, Card, ProgressBar, Screen, StatTile } from '@/components';
 import { useProgress } from '@/context/ProgressContext';
 import { colors, font, spacing } from '@/theme';
 
-const LABEL: Record<string, string> = { mcq: 'Word Meanings', fill: 'Fill in the Blanks', translate: 'Translation', mixed: 'Mixed' };
 
 export default function Profile() {
   const p = useProgress();
@@ -42,23 +41,6 @@ export default function Profile() {
         <StatTile icon="trophy" label="Best" value={`${p.bestScore}%`} tint={colors.pink} tintSoft={colors.pinkSoft} />
       </View>
 
-      <SectionHeader title="Recent quizzes" />
-      {p.results.length === 0 ? (
-        <Text style={font.small}>No quizzes yet. Take one from the Quiz tab!</Text>
-      ) : (
-        p.results.slice(0, 5).map((r) => (
-          <Card key={r.id} style={styles.result}>
-            <View style={{ flex: 1 }}>
-              <Text style={font.h3}>{LABEL[r.type] ?? r.type}</Text>
-              <Text style={font.small}>{new Date(r.takenAt).toLocaleDateString()}</Text>
-            </View>
-            <Text style={styles.score}>
-              {r.score}/{r.total}
-            </Text>
-          </Card>
-        ))
-      )}
-
       <AppButton title="Reset progress" variant="danger" onPress={confirmReset} />
     </Screen>
   );
@@ -68,6 +50,4 @@ const styles = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', gap: spacing.lg },
   avatar: { width: 68, height: 68, borderRadius: 34, backgroundColor: colors.primarySoft, alignItems: 'center', justifyContent: 'center' },
   row: { flexDirection: 'row', gap: spacing.md },
-  result: { flexDirection: 'row', alignItems: 'center' },
-  score: { fontSize: 18, fontWeight: '800', color: colors.primary },
 });

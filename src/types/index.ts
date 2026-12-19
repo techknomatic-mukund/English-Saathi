@@ -46,7 +46,19 @@ export interface SentenceSet {
 }
 
 export type LessonType = 'vocab' | 'grammar' | 'sentences';
-export type QuizType = 'mcq' | 'fill' | 'translate' | 'mixed';
+export type QuizType = 'mcq' | 'fill' | 'translate' | 'mixed' | `level-${number}`;
+
+export type LevelItem =
+  | { k: 'c'; prompt: string; answer: string; wrong: string[] }
+  | { k: 't'; mr: string; en: string; extra: string[] };
+export interface QuizLevel {
+  id: number;
+  band: string;
+  title: string;
+  titleMr: string;
+  icon: string;
+  items: LevelItem[];
+}
 
 export type Question =
   | { kind: 'mcq'; prompt: string; word: string; options: string[]; answer: string }
